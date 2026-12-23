@@ -1,0 +1,1 @@
+{ "name": "token-anzeige", "version": "0.1.0", "description": "Ampel-Anzeige für den Token-Verbrauch über dem Eingabefeld", "types": "./types/index.d.ts" }
